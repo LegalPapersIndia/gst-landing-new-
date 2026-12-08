@@ -30,12 +30,12 @@ export default function App() {
       <Reviews />
       <TrustStrip />
       <WhoNeedsGst />
-      <Services />
+       <InTheNews />
       <Pricing />
       <ProcessSteps />
       {/* <WhyUs /> */}
       <DocumentsRequired />
-      <InTheNews />
+      <Services/>
         <Gallery />
       <FAQ />
       <AppPromo />
